@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      面板按 1dp = 1px 的像素尺寸设计（车机 1920×720、160dpi），
+      统一使用 px，避免系统字体缩放 / 屏幕密度影响布局。
+    -->
+    <dimen name="panel_width">936px</dimen>
+    <dimen name="panel_height">584px</dimen>
+    <dimen name="panel_margin_start">16px</dimen>
+    <dimen name="panel_margin_top">112px</dimen>
+    <dimen name="panel_margin_bottom">24px</dimen>
+    <dimen name="panel_corner_radius">24px</dimen>
+
+    <!-- 页面（与 Dock 弹窗 item_pager 对齐） -->
+    <dimen name="grid_margin_top">16px</dimen>
+    <dimen name="grid_margin_start">8px</dimen>
+    <dimen name="grid_margin_end">16px</dimen>
+    <dimen name="indicator_bottom_margin">12px</dimen>
+    <dimen name="indicator_dot_width">22px</dimen>
+    <dimen name="indicator_dot_height">12px</dimen>
+    <dimen name="indicator_dot_size">12px</dimen>
+    <dimen name="indicator_dot_radius">6px</dimen>
+    <dimen name="indicator_dot_margin">11px</dimen>
+
+    <!-- 网格格子（与 Dock 弹窗 item_navigation_bar_dialog 对齐） -->
+    <dimen name="tile_width">144px</dimen>
+    <dimen name="tile_height">138px</dimen>
+    <dimen name="tile_top_margin">32px</dimen>
+    <dimen name="tile_margin_start">8px</dimen>
+    <dimen name="tile_icon_size">80px</dimen>
+    <dimen name="tile_icon_radius">20px</dimen>
+    <dimen name="tile_label_size">24px</dimen>
+    <dimen name="tile_label_top_margin">24px</dimen>
+    <dimen name="ring_stroke_width">4px</dimen>
+
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色（夜间）配色 -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="panel_surface">#FF1B1C1E</color>
+    <color name="panel_tint">#8017171A</color>
+    <color name="indicator_selected">#FFFFFFFF</color>
+    <color name="indicator_unselected">#66FFFFFF</color>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <!-- 悬浮面板：936×584，距左 16、距顶 112、距底 24；面板外不遮挡、不压暗桌面 -->
+    <RelativeLayout
+        android:id="@+id/panel"
+        android:layout_width="@dimen/panel_width"
+        android:layout_height="@dimen/panel_height"
+        android:layout_marginStart="@dimen/panel_margin_start"
+        android:layout_marginTop="@dimen/panel_margin_top"
+        android:layout_marginBottom="@dimen/panel_margin_bottom">
+
+        <biz.sixone.dockmate.ui.PanelBackdropView
+            android:id="@+id/panel_backdrop"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <biz.sixone.dockmate.ui.PageDotsView
+            android:id="@+id/page_dots"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/indicator_bottom_margin" />
+
+    </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 浅色（日间）配色 -->
+    <color name="text_primary">#FF2D3035</color>
+    <color name="panel_surface">#FFEDF0F5</color>
+    <color name="panel_tint">#80EDF0F5</color>
+    <color name="indicator_selected">#FF2D3035</color>
+    <color name="indicator_unselected">#662D3035</color>
+    <color name="accent">#FF427BFF</color>
+    <color name="ic_launcher_background">#FF427BFF</color>
+</resources>

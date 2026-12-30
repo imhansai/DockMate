@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用格子：80×80 图标 + 24px 名称，尺寸与 Dock 弹窗一致 -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/tile_width"
+    android:layout_height="@dimen/tile_height"
+    android:layout_marginTop="@dimen/tile_top_margin"
+    android:layout_marginStart="@dimen/tile_margin_start"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <FrameLayout
+        android:id="@+id/tile_icon_box"
+        android:layout_width="@dimen/tile_icon_size"
+        android:layout_height="@dimen/tile_icon_size"
+        android:layout_centerHorizontal="true"
+        android:clipChildren="false">
+
+        <biz.sixone.dockmate.ui.RoundedIconView
+            android:id="@+id/tile_icon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <!-- 拖拽落点高亮 -->
+        <ImageView
+            android:id="@+id/tile_ring"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/tile_ring"
+            android:importantForAccessibility="no"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tile_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tile_icon_box"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/tile_label_top_margin"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxEms="6"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/tile_label_size" />
+</RelativeLayout>

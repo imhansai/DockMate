@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 单页：6 列 × 3 行应用网格（每页 18 格），尺寸与 Dock 弹窗一致 -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/page_grid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/grid_margin_top"
+        android:layout_marginStart="@dimen/grid_margin_start"
+        android:layout_marginEnd="@dimen/grid_margin_end"
+        android:overScrollMode="never" />
+</RelativeLayout>
